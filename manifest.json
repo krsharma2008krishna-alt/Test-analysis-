@@ -1,0 +1,10 @@
+{
+  "name": "JEE Test Analysis Pro 5.1",
+  "short_name": "JEE Analytics",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0c18",
+  "theme_color": "#17152d",
+  "description": "JEE mock test analysis with a 75-question grid, preparation tracking and AI Coach.",
+  "icons": []
+}
